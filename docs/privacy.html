@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Privacy policy for the Cooking Companion private test.">
+    <title>Privacy policy — Cooking Companion</title>
+    <style>
+      :root { color-scheme: light; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #24382b; background: #f7f7f1; }
+      body { margin: 0; }
+      main { box-sizing: border-box; width: min(100% - 2rem, 48rem); margin: 3rem auto; padding: clamp(1.5rem, 5vw, 3rem); background: #fff; border: 1px solid #e5e8df; border-radius: 1.25rem; }
+      h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 6vw, 2.6rem); letter-spacing: -0.04em; }
+      h2 { margin: 2rem 0 .5rem; font-size: 1.2rem; }
+      p, li { color: #48564b; line-height: 1.7; }
+      a { color: #245d3d; }
+      .updated { color: #68756b; font-size: .95rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="index.html">Cooking Companion</a></p>
+      <h1>Privacy policy</h1>
+      <p class="updated">For the invite-only development test. Updated December 2026.</p>
+
+      <p>Cooking Companion is a learning project under development. This policy describes the information used by its planned private-test sign-in and recipe features. The local prompt-composer screen in Expo Go does not send prompts to a server.</p>
+
+      <h2>Information used</h2>
+      <p>If you sign in with Google, Google provides basic account information such as your email address and profile name to Amazon Cognito so the app can authenticate you. The app uses this information to identify your account and allow invited testers to sign in. It does not use Google account data for advertising.</p>
+      <p>When recipe features are available, the app processes the cooking prompts you submit, recipe responses, conversation messages, and edits you make. These are used to generate and maintain your recipes.</p>
+
+      <h2>How information is handled</h2>
+      <p>The planned private-test service uses Amazon Web Services (AWS) for authentication, API requests, and private recipe storage. Recipe and conversation data is associated with the signed-in account so one tester cannot access another tester’s saved data. To generate or update a recipe, the relevant prompt and recipe context are sent to Amazon Bedrock. The selected Bedrock setup may process requests in supported AWS Regions within the European Union.</p>
+      <p>Google and AWS process information as service providers for sign-in and app operation. Cooking Companion does not sell personal information or make recipes public.</p>
+
+      <h2>Retention and requests</h2>
+      <p>Recipe and conversation data is kept while needed to operate the private test. You can contact the app developer using the support email shown on the Google sign-in consent screen to ask a question or request deletion of your test data.</p>
+
+      <h2>Changes and contact</h2>
+      <p>This policy will be updated if the app’s data practices change. For privacy questions, contact the app developer using the support email shown on the Google sign-in consent screen.</p>
+    </main>
+  </body>
+</html>

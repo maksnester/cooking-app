@@ -26,4 +26,4 @@ Use the authenticated HTTP API with controlled persistence to verify list, fetch
 
 ## Parent spec
 
-[`docs/specs/first-version-cooking-companion.md`](../../../docs/specs/first-version-cooking-companion.md)
+[`first-version-cooking-companion.md`](../../../.specs/first-version-cooking-companion.md)

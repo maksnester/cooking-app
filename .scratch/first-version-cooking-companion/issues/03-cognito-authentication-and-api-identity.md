@@ -27,4 +27,4 @@ Verify the sign-in flow in a local development build. At the HTTP API boundary, 
 
 ## Parent spec
 
-[`docs/specs/first-version-cooking-companion.md`](../../../docs/specs/first-version-cooking-companion.md)
+[`first-version-cooking-companion.md`](../../../.specs/first-version-cooking-companion.md)

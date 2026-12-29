@@ -26,4 +26,4 @@ Confirm the selected model is enabled, the budget alert exists, and the needed c
 
 ## Parent spec
 
-[`docs/specs/first-version-cooking-companion.md`](../../../docs/specs/first-version-cooking-companion.md)
+[`first-version-cooking-companion.md`](../../../.specs/first-version-cooking-companion.md)

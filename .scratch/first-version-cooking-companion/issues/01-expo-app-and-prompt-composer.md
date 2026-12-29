@@ -37,4 +37,4 @@ Run `npm test` and `npm run typecheck`. Component tests cover visible suggestion
 
 ## Parent spec
 
-[`docs/specs/first-version-cooking-companion.md`](../../../docs/specs/first-version-cooking-companion.md)
+[`first-version-cooking-companion.md`](../../../.specs/first-version-cooking-companion.md)

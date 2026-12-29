@@ -27,4 +27,4 @@ At the authenticated HTTP API seam, verify a follow-up uses the edited recipe, p
 
 ## Parent spec
 
-[`docs/specs/first-version-cooking-companion.md`](../../../docs/specs/first-version-cooking-companion.md)
+[`first-version-cooking-companion.md`](../../../.specs/first-version-cooking-companion.md)

@@ -96,11 +96,11 @@ Verify behavior through the authenticated HTTP API, at the boundary a signed-in 
 
 ## Source documents
 
-- [Product brief](../product-brief.md)
-- [First-version architecture](../architecture.md)
-- [Domain model](../domain-model.md)
-- [Glossary](../glossary.md)
-- [ADR 0001: AWS serverless backend](../adr/0001-serverless-aws-stack.md)
-- [ADR 0002: Markdown-first recipe and conversation](../adr/0002-markdown-first-recipe-and-conversation.md)
+- [Product brief](product-brief.md)
+- [First-version architecture](architecture.md)
+- [Domain model](domain-model.md)
+- [Glossary](glossary.md)
+- [ADR 0001: AWS serverless backend](adr/0001-serverless-aws-stack.md)
+- [ADR 0002: Markdown-first recipe and conversation](adr/0002-markdown-first-recipe-and-conversation.md)
 
 The settled recipe field name is `content`; its value is Markdown text. This resolves the differing labels in the source docs for this handoff.

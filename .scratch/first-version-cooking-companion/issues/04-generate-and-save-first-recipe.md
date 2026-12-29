@@ -27,4 +27,4 @@ At the authenticated HTTP API boundary, use controlled model and persistence beh
 
 ## Parent spec
 
-[`docs/specs/first-version-cooking-companion.md`](../../../docs/specs/first-version-cooking-companion.md)
+[`first-version-cooking-companion.md`](../../../.specs/first-version-cooking-companion.md)
